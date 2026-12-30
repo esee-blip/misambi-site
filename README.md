@@ -10,7 +10,8 @@ optional: `tools/build_gallery.py` prepares gallery photos (see below).
 | --- | --- |
 | `index.html` | Home |
 | `about.html` | Story, mission and vision, values, team, partners |
-| `programs.html` | Programs, how an outreach day works, upcoming camps |
+| `programs.html` | Programs, how an outreach day works, past camps |
+| `first-camp.html` | Photo story of the 12 December 2026 camp (photos in `images/first-camp/`) |
 | `get-involved.html` | Donate (M-Pesa, bank, card), volunteer, partner, FAQ |
 | `gallery.html` | Date-organised photo gallery: 4 featured photos, "Explore all", full-screen viewer |
 | `contact.html` | Contact details, message form, map |

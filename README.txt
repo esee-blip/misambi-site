@@ -6,7 +6,7 @@ WHAT'S IN THIS FOLDER
 ---------------------
   index.html          Home page
   about.html          About: story, mission & vision, values, team, partners
-  programs.html       Programs, "a day at a camp", upcoming camps
+  programs.html       Programs, "a day at a camp", past camps
   get-involved.html   Donate (M-Pesa Send Money / card), volunteer, partner, FAQ
   gallery.html        Photo gallery, organised by date, with a full-screen viewer
   contact.html        Contact details, message form, map
